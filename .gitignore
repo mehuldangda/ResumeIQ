@@ -30,3 +30,8 @@ Thumbs.db
 tmp/
 temp/
 *.log
+
+# Personal Interview & Resume Preparation Docs (keep local only)
+personal_docs/
+INTERVIEW_QUESTIONS_AND_ANSWERS*
+RESUMEIQ_ATS_RESUME_AND_PROJECT_DESCRIPTION*

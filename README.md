@@ -197,7 +197,9 @@ ResumeIQ/
 │   ├── analyze.py                          # PDF uploader & JD input workspace
 │   ├── results.py                          # Match summary, skill chips, gaps & expanders
 │   └── recommendations.py                  # Top-3 curated role recommendations
-├── assets/screenshots/                     # Verified UI screenshots
+├── assets/
+│   ├── favicon.png                         # Browser tab favicon
+│   └── screenshots/                        # Verified UI screenshots
 ├── data/processed/                         # Prepared pairs, benchmark & 14 role profiles
 ├── models/                                 # Persisted Joblib ML bundles (~58 KB total)
 ├── reports/                                # Audit & model evaluation reports + confusion matrix
@@ -205,7 +207,6 @@ ResumeIQ/
 ├── src/                                    # Core NLP, PDF, skill extraction, ML & UI modules
 ├── tests/                                  # Unit tests & headless Streamlit AppTest suite
 ├── ARCHITECTURE.md
-├── INTERVIEW_QUESTIONS_AND_ANSWERS.md
 ├── README.md
 └── requirements.txt
 ```

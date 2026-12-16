@@ -2,13 +2,18 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import streamlit as st
 
 from src.ui.components import render_footer
 from src.ui.styles import inject_minimal_styles
 
+_FAVICON_PATH = Path(__file__).resolve().parent / "assets" / "favicon.png"
+_PAGE_ICON = str(_FAVICON_PATH) if _FAVICON_PATH.exists() else ":material/description:"
+
 st.set_page_config(
-    page_icon=":material/description:",
+    page_icon=_PAGE_ICON,
     layout="centered",
     initial_sidebar_state="collapsed",
 )
