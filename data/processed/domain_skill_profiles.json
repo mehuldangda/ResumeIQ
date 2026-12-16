@@ -1,0 +1,1052 @@
+{
+  "Cybersecurity": {
+    "posting_count": 47,
+    "top_required_skills": [
+      {
+        "skill": "Incident Response",
+        "count": 36,
+        "prevalence_pct": 76.6
+      },
+      {
+        "skill": "NIST Framework",
+        "count": 35,
+        "prevalence_pct": 74.5
+      },
+      {
+        "skill": "SIEM",
+        "count": 35,
+        "prevalence_pct": 74.5
+      },
+      {
+        "skill": "ISO 27001",
+        "count": 32,
+        "prevalence_pct": 68.1
+      },
+      {
+        "skill": "Cloud Security (AWS/GCP)",
+        "count": 21,
+        "prevalence_pct": 44.7
+      },
+      {
+        "skill": "Splunk",
+        "count": 20,
+        "prevalence_pct": 42.6
+      },
+      {
+        "skill": "Threat Intelligence",
+        "count": 20,
+        "prevalence_pct": 42.6
+      },
+      {
+        "skill": "OSCP",
+        "count": 18,
+        "prevalence_pct": 38.3
+      },
+      {
+        "skill": "PKI",
+        "count": 18,
+        "prevalence_pct": 38.3
+      },
+      {
+        "skill": "Python",
+        "count": 18,
+        "prevalence_pct": 38.3
+      },
+      {
+        "skill": "Zero Trust",
+        "count": 17,
+        "prevalence_pct": 36.2
+      },
+      {
+        "skill": "Metasploit",
+        "count": 16,
+        "prevalence_pct": 34.0
+      },
+      {
+        "skill": "Vulnerability Assessment",
+        "count": 16,
+        "prevalence_pct": 34.0
+      },
+      {
+        "skill": "Wireshark",
+        "count": 16,
+        "prevalence_pct": 34.0
+      },
+      {
+        "skill": "AWS",
+        "count": 15,
+        "prevalence_pct": 31.9
+      },
+      {
+        "skill": "DLP",
+        "count": 15,
+        "prevalence_pct": 31.9
+      },
+      {
+        "skill": "Forensics",
+        "count": 15,
+        "prevalence_pct": 31.9
+      },
+      {
+        "skill": "GCP",
+        "count": 15,
+        "prevalence_pct": 31.9
+      },
+      {
+        "skill": "Network Security",
+        "count": 15,
+        "prevalence_pct": 31.9
+      },
+      {
+        "skill": "Penetration Testing",
+        "count": 15,
+        "prevalence_pct": 31.9
+      }
+    ]
+  },
+  "Data Science": {
+    "posting_count": 47,
+    "top_required_skills": [
+      {
+        "skill": "Computer Vision",
+        "count": 20,
+        "prevalence_pct": 42.6
+      },
+      {
+        "skill": "Feature Engineering",
+        "count": 16,
+        "prevalence_pct": 34.0
+      },
+      {
+        "skill": "Kubeflow",
+        "count": 15,
+        "prevalence_pct": 31.9
+      },
+      {
+        "skill": "Statistics",
+        "count": 15,
+        "prevalence_pct": 31.9
+      },
+      {
+        "skill": "LightGBM",
+        "count": 14,
+        "prevalence_pct": 29.8
+      },
+      {
+        "skill": "Power BI",
+        "count": 13,
+        "prevalence_pct": 27.7
+      },
+      {
+        "skill": "Python",
+        "count": 13,
+        "prevalence_pct": 27.7
+      },
+      {
+        "skill": "SQL",
+        "count": 13,
+        "prevalence_pct": 27.7
+      },
+      {
+        "skill": "Scikit-learn",
+        "count": 13,
+        "prevalence_pct": 27.7
+      },
+      {
+        "skill": "Hypothesis Testing",
+        "count": 12,
+        "prevalence_pct": 25.5
+      },
+      {
+        "skill": "MLflow",
+        "count": 12,
+        "prevalence_pct": 25.5
+      },
+      {
+        "skill": "NLP",
+        "count": 12,
+        "prevalence_pct": 25.5
+      },
+      {
+        "skill": "PyTorch",
+        "count": 12,
+        "prevalence_pct": 25.5
+      },
+      {
+        "skill": "Time Series",
+        "count": 12,
+        "prevalence_pct": 25.5
+      },
+      {
+        "skill": "Hadoop",
+        "count": 11,
+        "prevalence_pct": 23.4
+      },
+      {
+        "skill": "Keras",
+        "count": 11,
+        "prevalence_pct": 23.4
+      },
+      {
+        "skill": "Redshift",
+        "count": 10,
+        "prevalence_pct": 21.3
+      },
+      {
+        "skill": "Tableau",
+        "count": 10,
+        "prevalence_pct": 21.3
+      },
+      {
+        "skill": "Transformers",
+        "count": 10,
+        "prevalence_pct": 21.3
+      },
+      {
+        "skill": "XGBoost",
+        "count": 10,
+        "prevalence_pct": 21.3
+      }
+    ]
+  },
+  "DevOps": {
+    "posting_count": 50,
+    "top_required_skills": [
+      {
+        "skill": "Kubernetes",
+        "count": 39,
+        "prevalence_pct": 78.0
+      },
+      {
+        "skill": "Terraform",
+        "count": 35,
+        "prevalence_pct": 70.0
+      },
+      {
+        "skill": "CI/CD",
+        "count": 34,
+        "prevalence_pct": 68.0
+      },
+      {
+        "skill": "Infrastructure as Code",
+        "count": 33,
+        "prevalence_pct": 66.0
+      },
+      {
+        "skill": "Helm",
+        "count": 30,
+        "prevalence_pct": 60.0
+      },
+      {
+        "skill": "GitLab CI",
+        "count": 17,
+        "prevalence_pct": 34.0
+      },
+      {
+        "skill": "GCP",
+        "count": 16,
+        "prevalence_pct": 32.0
+      },
+      {
+        "skill": "Linux",
+        "count": 16,
+        "prevalence_pct": 32.0
+      },
+      {
+        "skill": "AWS",
+        "count": 15,
+        "prevalence_pct": 30.0
+      },
+      {
+        "skill": "EKS",
+        "count": 15,
+        "prevalence_pct": 30.0
+      },
+      {
+        "skill": "Grafana",
+        "count": 15,
+        "prevalence_pct": 30.0
+      },
+      {
+        "skill": "Site Reliability Engineering",
+        "count": 15,
+        "prevalence_pct": 30.0
+      },
+      {
+        "skill": "Bash",
+        "count": 14,
+        "prevalence_pct": 28.0
+      },
+      {
+        "skill": "HAProxy",
+        "count": 14,
+        "prevalence_pct": 28.0
+      },
+      {
+        "skill": "Service Mesh",
+        "count": 14,
+        "prevalence_pct": 28.0
+      },
+      {
+        "skill": "Azure",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "Datadog",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "Istio",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "Nginx",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "GKE",
+        "count": 12,
+        "prevalence_pct": 24.0
+      }
+    ]
+  },
+  "Finance": {
+    "posting_count": 62,
+    "top_required_skills": [
+      {
+        "skill": "GAAP",
+        "count": 49,
+        "prevalence_pct": 79.0
+      },
+      {
+        "skill": "IFRS",
+        "count": 48,
+        "prevalence_pct": 77.4
+      },
+      {
+        "skill": "M&A",
+        "count": 48,
+        "prevalence_pct": 77.4
+      },
+      {
+        "skill": "Valuation",
+        "count": 46,
+        "prevalence_pct": 74.2
+      },
+      {
+        "skill": "Due Diligence",
+        "count": 45,
+        "prevalence_pct": 72.6
+      },
+      {
+        "skill": "Budgeting",
+        "count": 41,
+        "prevalence_pct": 66.1
+      },
+      {
+        "skill": "CFA",
+        "count": 26,
+        "prevalence_pct": 41.9
+      },
+      {
+        "skill": "Investment Banking",
+        "count": 24,
+        "prevalence_pct": 38.7
+      },
+      {
+        "skill": "Cash Flow Management",
+        "count": 22,
+        "prevalence_pct": 35.5
+      },
+      {
+        "skill": "Auditing",
+        "count": 21,
+        "prevalence_pct": 33.9
+      },
+      {
+        "skill": "FP&A",
+        "count": 21,
+        "prevalence_pct": 33.9
+      },
+      {
+        "skill": "SAP",
+        "count": 21,
+        "prevalence_pct": 33.9
+      },
+      {
+        "skill": "Accounting",
+        "count": 20,
+        "prevalence_pct": 32.3
+      },
+      {
+        "skill": "Equity Research",
+        "count": 20,
+        "prevalence_pct": 32.3
+      },
+      {
+        "skill": "QuickBooks",
+        "count": 19,
+        "prevalence_pct": 30.6
+      },
+      {
+        "skill": "VBA",
+        "count": 19,
+        "prevalence_pct": 30.6
+      },
+      {
+        "skill": "Bloomberg Terminal",
+        "count": 18,
+        "prevalence_pct": 29.0
+      },
+      {
+        "skill": "DCF Analysis",
+        "count": 18,
+        "prevalence_pct": 29.0
+      },
+      {
+        "skill": "Treasury",
+        "count": 18,
+        "prevalence_pct": 29.0
+      },
+      {
+        "skill": "Credit Analysis",
+        "count": 16,
+        "prevalence_pct": 25.8
+      }
+    ]
+  },
+  "Human Resources": {
+    "posting_count": 50,
+    "top_required_skills": [
+      {
+        "skill": "Performance Management",
+        "count": 41,
+        "prevalence_pct": 82.0
+      },
+      {
+        "skill": "HR Analytics",
+        "count": 39,
+        "prevalence_pct": 78.0
+      },
+      {
+        "skill": "Training & Development",
+        "count": 39,
+        "prevalence_pct": 78.0
+      },
+      {
+        "skill": "Payroll",
+        "count": 37,
+        "prevalence_pct": 74.0
+      },
+      {
+        "skill": "Employee Relations",
+        "count": 23,
+        "prevalence_pct": 46.0
+      },
+      {
+        "skill": "SAP HR",
+        "count": 22,
+        "prevalence_pct": 44.0
+      },
+      {
+        "skill": "Talent Acquisition",
+        "count": 22,
+        "prevalence_pct": 44.0
+      },
+      {
+        "skill": "Exit Management",
+        "count": 20,
+        "prevalence_pct": 40.0
+      },
+      {
+        "skill": "Change Management",
+        "count": 19,
+        "prevalence_pct": 38.0
+      },
+      {
+        "skill": "HRMS",
+        "count": 19,
+        "prevalence_pct": 38.0
+      },
+      {
+        "skill": "Onboarding",
+        "count": 19,
+        "prevalence_pct": 38.0
+      },
+      {
+        "skill": "Employer Branding",
+        "count": 18,
+        "prevalence_pct": 36.0
+      },
+      {
+        "skill": "HRIS",
+        "count": 18,
+        "prevalence_pct": 36.0
+      },
+      {
+        "skill": "Labor Law",
+        "count": 18,
+        "prevalence_pct": 36.0
+      },
+      {
+        "skill": "Conflict Resolution",
+        "count": 16,
+        "prevalence_pct": 32.0
+      },
+      {
+        "skill": "SuccessFactors",
+        "count": 16,
+        "prevalence_pct": 32.0
+      },
+      {
+        "skill": "Workforce Planning",
+        "count": 16,
+        "prevalence_pct": 32.0
+      },
+      {
+        "skill": "Diversity & Inclusion",
+        "count": 15,
+        "prevalence_pct": 30.0
+      },
+      {
+        "skill": "Succession Planning",
+        "count": 15,
+        "prevalence_pct": 30.0
+      },
+      {
+        "skill": "LinkedIn Recruiter",
+        "count": 14,
+        "prevalence_pct": 28.0
+      }
+    ]
+  },
+  "Marketing": {
+    "posting_count": 59,
+    "top_required_skills": [
+      {
+        "skill": "Email Marketing",
+        "count": 47,
+        "prevalence_pct": 79.7
+      },
+      {
+        "skill": "SEO",
+        "count": 45,
+        "prevalence_pct": 76.3
+      },
+      {
+        "skill": "Adobe Suite",
+        "count": 25,
+        "prevalence_pct": 42.4
+      },
+      {
+        "skill": "Brand Strategy",
+        "count": 24,
+        "prevalence_pct": 40.7
+      },
+      {
+        "skill": "Google Ads",
+        "count": 22,
+        "prevalence_pct": 37.3
+      },
+      {
+        "skill": "Content Marketing",
+        "count": 21,
+        "prevalence_pct": 35.6
+      },
+      {
+        "skill": "Salesforce",
+        "count": 20,
+        "prevalence_pct": 33.9
+      },
+      {
+        "skill": "Conversion Rate Optimisation",
+        "count": 19,
+        "prevalence_pct": 32.2
+      },
+      {
+        "skill": "Influencer Marketing",
+        "count": 19,
+        "prevalence_pct": 32.2
+      },
+      {
+        "skill": "Video Marketing",
+        "count": 19,
+        "prevalence_pct": 32.2
+      },
+      {
+        "skill": "Marketo",
+        "count": 18,
+        "prevalence_pct": 30.5
+      },
+      {
+        "skill": "Programmatic Advertising",
+        "count": 18,
+        "prevalence_pct": 30.5
+      },
+      {
+        "skill": "Copywriting",
+        "count": 17,
+        "prevalence_pct": 28.8
+      },
+      {
+        "skill": "HubSpot",
+        "count": 17,
+        "prevalence_pct": 28.8
+      },
+      {
+        "skill": "Market Research",
+        "count": 17,
+        "prevalence_pct": 28.8
+      },
+      {
+        "skill": "Growth Hacking",
+        "count": 16,
+        "prevalence_pct": 27.1
+      },
+      {
+        "skill": "LinkedIn Ads",
+        "count": 16,
+        "prevalence_pct": 27.1
+      },
+      {
+        "skill": "Marketing Automation",
+        "count": 16,
+        "prevalence_pct": 27.1
+      },
+      {
+        "skill": "PR",
+        "count": 16,
+        "prevalence_pct": 27.1
+      },
+      {
+        "skill": "Community Management",
+        "count": 15,
+        "prevalence_pct": 25.4
+      }
+    ]
+  },
+  "Product Management": {
+    "posting_count": 52,
+    "top_required_skills": [
+      {
+        "skill": "Customer Discovery",
+        "count": 38,
+        "prevalence_pct": 73.1
+      },
+      {
+        "skill": "KPIs",
+        "count": 37,
+        "prevalence_pct": 71.2
+      },
+      {
+        "skill": "OKRs",
+        "count": 37,
+        "prevalence_pct": 71.2
+      },
+      {
+        "skill": "Roadmapping",
+        "count": 34,
+        "prevalence_pct": 65.4
+      },
+      {
+        "skill": "Scrum",
+        "count": 21,
+        "prevalence_pct": 40.4
+      },
+      {
+        "skill": "Figma",
+        "count": 20,
+        "prevalence_pct": 38.5
+      },
+      {
+        "skill": "Amplitude",
+        "count": 18,
+        "prevalence_pct": 34.6
+      },
+      {
+        "skill": "JIRA",
+        "count": 18,
+        "prevalence_pct": 34.6
+      },
+      {
+        "skill": "Competitive Analysis",
+        "count": 17,
+        "prevalence_pct": 32.7
+      },
+      {
+        "skill": "Feature Prioritisation",
+        "count": 17,
+        "prevalence_pct": 32.7
+      },
+      {
+        "skill": "Miro",
+        "count": 17,
+        "prevalence_pct": 32.7
+      },
+      {
+        "skill": "RICE Framework",
+        "count": 17,
+        "prevalence_pct": 32.7
+      },
+      {
+        "skill": "Agile",
+        "count": 16,
+        "prevalence_pct": 30.8
+      },
+      {
+        "skill": "Growth Hacking",
+        "count": 16,
+        "prevalence_pct": 30.8
+      },
+      {
+        "skill": "Mixpanel",
+        "count": 16,
+        "prevalence_pct": 30.8
+      },
+      {
+        "skill": "MoSCoW",
+        "count": 15,
+        "prevalence_pct": 28.8
+      },
+      {
+        "skill": "Stakeholder Management",
+        "count": 15,
+        "prevalence_pct": 28.8
+      },
+      {
+        "skill": "A/B Testing",
+        "count": 14,
+        "prevalence_pct": 26.9
+      },
+      {
+        "skill": "PRD Writing",
+        "count": 14,
+        "prevalence_pct": 26.9
+      },
+      {
+        "skill": "Product Analytics",
+        "count": 14,
+        "prevalence_pct": 26.9
+      }
+    ]
+  },
+  "Sales": {
+    "posting_count": 41,
+    "top_required_skills": [
+      {
+        "skill": "Demo Skills",
+        "count": 32,
+        "prevalence_pct": 78.0
+      },
+      {
+        "skill": "Customer Success",
+        "count": 30,
+        "prevalence_pct": 73.2
+      },
+      {
+        "skill": "CRM",
+        "count": 29,
+        "prevalence_pct": 70.7
+      },
+      {
+        "skill": "Negotiation",
+        "count": 23,
+        "prevalence_pct": 56.1
+      },
+      {
+        "skill": "SDR",
+        "count": 17,
+        "prevalence_pct": 41.5
+      },
+      {
+        "skill": "MEDDIC",
+        "count": 16,
+        "prevalence_pct": 39.0
+      },
+      {
+        "skill": "Cold Outreach",
+        "count": 15,
+        "prevalence_pct": 36.6
+      },
+      {
+        "skill": "Enterprise Sales",
+        "count": 15,
+        "prevalence_pct": 36.6
+      },
+      {
+        "skill": "Proposal Writing",
+        "count": 15,
+        "prevalence_pct": 36.6
+      },
+      {
+        "skill": "Revenue Forecasting",
+        "count": 15,
+        "prevalence_pct": 36.6
+      },
+      {
+        "skill": "Salesforce",
+        "count": 15,
+        "prevalence_pct": 36.6
+      },
+      {
+        "skill": "Upselling",
+        "count": 15,
+        "prevalence_pct": 36.6
+      },
+      {
+        "skill": "LinkedIn Sales Navigator",
+        "count": 14,
+        "prevalence_pct": 34.1
+      },
+      {
+        "skill": "Pipeline Management",
+        "count": 14,
+        "prevalence_pct": 34.1
+      },
+      {
+        "skill": "Account Management",
+        "count": 13,
+        "prevalence_pct": 31.7
+      },
+      {
+        "skill": "Channel Partnerships",
+        "count": 13,
+        "prevalence_pct": 31.7
+      },
+      {
+        "skill": "HubSpot",
+        "count": 13,
+        "prevalence_pct": 31.7
+      },
+      {
+        "skill": "SPIN Selling",
+        "count": 13,
+        "prevalence_pct": 31.7
+      },
+      {
+        "skill": "Cross-selling",
+        "count": 12,
+        "prevalence_pct": 29.3
+      },
+      {
+        "skill": "BDR",
+        "count": 11,
+        "prevalence_pct": 26.8
+      }
+    ]
+  },
+  "Software Engineering": {
+    "posting_count": 50,
+    "top_required_skills": [
+      {
+        "skill": "Python",
+        "count": 18,
+        "prevalence_pct": 36.0
+      },
+      {
+        "skill": "gRPC",
+        "count": 16,
+        "prevalence_pct": 32.0
+      },
+      {
+        "skill": "JavaScript",
+        "count": 15,
+        "prevalence_pct": 30.0
+      },
+      {
+        "skill": "System Design",
+        "count": 15,
+        "prevalence_pct": 30.0
+      },
+      {
+        "skill": "Linux",
+        "count": 14,
+        "prevalence_pct": 28.0
+      },
+      {
+        "skill": "Django",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "Kafka",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "Node.js",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "Redis",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "Rust",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "Terraform",
+        "count": 13,
+        "prevalence_pct": 26.0
+      },
+      {
+        "skill": "FastAPI",
+        "count": 12,
+        "prevalence_pct": 24.0
+      },
+      {
+        "skill": "Java",
+        "count": 12,
+        "prevalence_pct": 24.0
+      },
+      {
+        "skill": "Microservices",
+        "count": 12,
+        "prevalence_pct": 24.0
+      },
+      {
+        "skill": "TypeScript",
+        "count": 12,
+        "prevalence_pct": 24.0
+      },
+      {
+        "skill": "Vue.js",
+        "count": 12,
+        "prevalence_pct": 24.0
+      },
+      {
+        "skill": "AWS",
+        "count": 11,
+        "prevalence_pct": 22.0
+      },
+      {
+        "skill": "Angular",
+        "count": 11,
+        "prevalence_pct": 22.0
+      },
+      {
+        "skill": "C++",
+        "count": 11,
+        "prevalence_pct": 22.0
+      },
+      {
+        "skill": "Jenkins",
+        "count": 11,
+        "prevalence_pct": 22.0
+      }
+    ]
+  },
+  "UI/UX Design": {
+    "posting_count": 42,
+    "top_required_skills": [
+      {
+        "skill": "User Research",
+        "count": 37,
+        "prevalence_pct": 88.1
+      },
+      {
+        "skill": "Usability Testing",
+        "count": 34,
+        "prevalence_pct": 81.0
+      },
+      {
+        "skill": "Figma",
+        "count": 33,
+        "prevalence_pct": 78.6
+      },
+      {
+        "skill": "Prototyping",
+        "count": 32,
+        "prevalence_pct": 76.2
+      },
+      {
+        "skill": "Accessibility (WCAG)",
+        "count": 31,
+        "prevalence_pct": 73.8
+      },
+      {
+        "skill": "User Flows",
+        "count": 31,
+        "prevalence_pct": 73.8
+      },
+      {
+        "skill": "Wireframing",
+        "count": 31,
+        "prevalence_pct": 73.8
+      },
+      {
+        "skill": "Design Systems",
+        "count": 26,
+        "prevalence_pct": 61.9
+      },
+      {
+        "skill": "Visual Design",
+        "count": 18,
+        "prevalence_pct": 42.9
+      },
+      {
+        "skill": "Zeplin",
+        "count": 17,
+        "prevalence_pct": 40.5
+      },
+      {
+        "skill": "Storyboarding",
+        "count": 16,
+        "prevalence_pct": 38.1
+      },
+      {
+        "skill": "Card Sorting",
+        "count": 15,
+        "prevalence_pct": 35.7
+      },
+      {
+        "skill": "Lottie",
+        "count": 15,
+        "prevalence_pct": 35.7
+      },
+      {
+        "skill": "Motion Design",
+        "count": 15,
+        "prevalence_pct": 35.7
+      },
+      {
+        "skill": "HTML/CSS",
+        "count": 14,
+        "prevalence_pct": 33.3
+      },
+      {
+        "skill": "Interaction Design",
+        "count": 14,
+        "prevalence_pct": 33.3
+      },
+      {
+        "skill": "Sketch",
+        "count": 13,
+        "prevalence_pct": 31.0
+      },
+      {
+        "skill": "Information Architecture",
+        "count": 12,
+        "prevalence_pct": 28.6
+      },
+      {
+        "skill": "Adobe XD",
+        "count": 11,
+        "prevalence_pct": 26.2
+      },
+      {
+        "skill": "Design Thinking",
+        "count": 11,
+        "prevalence_pct": 26.2
+      }
+    ]
+  }
+}

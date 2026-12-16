@@ -1,0 +1,32 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Raw Kaggle Archive (verify license before public redistribution)
+data/raw/
+
+# Secrets & Credentials
+.env
+.streamlit/secrets.toml
+*.pem
+*.key
+kaggle.json
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary Uploads & Logs
+tmp/
+temp/
+*.log

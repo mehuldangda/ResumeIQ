@@ -1,0 +1,73 @@
+name: ResumeIQ CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download required NLTK data
+        run: |
+          python -c "import nltk; [nltk.download(p, quiet=True) for p in ['punkt', 'punkt_tab', 'stopwords', 'wordnet', 'averaged_perceptron_tagger_eng']]"
+
+      - name: Validate project imports and configuration
+        run: |
+          python -c "
+          from pathlib import Path
+          import src.pdf_extractor, src.preprocessing, src.skill_extractor
+          import src.resume_parser, src.jd_analyzer, src.similarity_engine
+          import src.feature_engineering, src.match_classifier, src.match_score_predictor
+          import src.resume_matcher, src.job_recommender, src.ui_helpers
+          for rel in [
+              'app.py',
+              '.streamlit/config.toml',
+              'models/match_classifier_bundle.joblib',
+              'models/match_regressor_bundle.joblib',
+              'models/job_recommender_bundle.joblib',
+              'data/processed/curated_role_profiles.csv',
+          ]:
+              assert Path(rel).exists(), f'Missing required file: {rel}'
+          print('Imports and required artifacts validated.')
+          "
+
+      - name: Verify core matching and scoring consistency
+        run: |
+          python -c "
+          from src.resume_matcher import evaluate_resume_against_jd
+          from src.match_classifier import MatchClassifier
+          from src.match_score_predictor import MatchScorePredictor
+
+          clf = MatchClassifier()
+          reg = MatchScorePredictor()
+          resume = 'Skills: Python, SQL, Pandas, NumPy, Scikit-learn, NLP, Statistics, Feature Engineering. Education: B.Tech IT.'
+          good_jd = 'Job Title: Data Scientist\nRequired Skills: Python, SQL, Pandas, NumPy, Scikit-learn, Statistics, Feature Engineering, NLP'
+          bad_jd = 'Job Title: Account Executive\nRequired Skills: B2B Sales, Cold Outreach, Salesforce, HubSpot, MEDDIC'
+
+          good = evaluate_resume_against_jd(resume, good_jd, classifier=clf, regressor=reg)
+          bad = evaluate_resume_against_jd(resume, bad_jd, classifier=clf, regressor=reg)
+          assert good.overall_match_score_pct >= 70.0 and good.match_interpretation == 'Match'
+          assert bad.overall_match_score_pct < 20.0 and bad.match_interpretation == 'Low Match'
+          print(f'Verified scoring consistency: good={good.overall_match_score_pct}%, bad={bad.overall_match_score_pct}%')
+          "
+
+      - name: Run automated Pytest suite
+        run: pytest -v

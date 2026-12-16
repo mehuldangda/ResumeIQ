@@ -1,0 +1,143 @@
+{
+  "manifest": {
+    "source_url": "https://www.kaggle.com/datasets/jainishkumar/resume-job-description-matching-dataset",
+    "download_url": "https://www.kaggle.com/api/v1/datasets/download/jainishkumar/resume-job-description-matching-dataset",
+    "download_date_utc": "2026-12-16T08:26:14Z",
+    "license": "Unspecified / Verify on Kaggle dataset page before public redistribution",
+    "record_count": 500,
+    "columns": [
+      "resume_text",
+      "job_description",
+      "match_score",
+      "match_label"
+    ],
+    "files": [
+      {
+        "filename": "resume-job-description-matching-dataset.zip",
+        "size_bytes": 249832,
+        "sha256": "77f646672ce8ce22583984c721bebc5e3be17dfbbacd7fb1ffa8e11f97649803"
+      },
+      {
+        "filename": "resumeJD2_pairs.csv",
+        "size_bytes": 1261502,
+        "sha256": "917285aba7db95c732890a44011015282dda76096bb43b711888a37de33602c8"
+      }
+    ]
+  },
+  "row_count": 500,
+  "column_count": 4,
+  "columns": [
+    "resume_text",
+    "job_description",
+    "match_score",
+    "match_label"
+  ],
+  "dtypes": {
+    "resume_text": "str",
+    "job_description": "str",
+    "match_score": "float64",
+    "match_label": "str"
+  },
+  "null_counts": {
+    "resume_text": 0,
+    "job_description": 0,
+    "match_score": 0,
+    "match_label": 0
+  },
+  "exact_duplicate_rows": 0,
+  "unique_counts": {
+    "resume_text": 500,
+    "job_description": 500,
+    "match_score": 93,
+    "match_label": 3
+  },
+  "match_label_distribution": {
+    "no match": 190,
+    "match": 158,
+    "partial match": 152
+  },
+  "match_score_summary": {
+    "count": 500.0,
+    "mean": 0.5297,
+    "std": 0.2839,
+    "min": 0.05,
+    "25%": 0.28,
+    "50%": 0.54,
+    "75%": 0.79,
+    "max": 0.98
+  },
+  "score_by_label": {
+    "match": {
+      "count": 158.0,
+      "min": 0.75,
+      "median": 0.86,
+      "mean": 0.8606,
+      "max": 0.98,
+      "std": 0.0701
+    },
+    "no match": {
+      "count": 190.0,
+      "min": 0.05,
+      "median": 0.215,
+      "mean": 0.22,
+      "max": 0.39,
+      "std": 0.1033
+    },
+    "partial match": {
+      "count": 152.0,
+      "min": 0.4,
+      "median": 0.58,
+      "mean": 0.573,
+      "max": 0.74,
+      "std": 0.1036
+    }
+  },
+  "jd_domain_distribution": {
+    "Finance": 62,
+    "Marketing": 59,
+    "Product Management": 52,
+    "Human Resources": 50,
+    "Software Engineering": 50,
+    "DevOps": 50,
+    "Cybersecurity": 47,
+    "Data Science": 47,
+    "UI/UX Design": 42,
+    "Sales": 41
+  },
+  "unique_jd_titles": 76,
+  "unique_resume_names": 431,
+  "duplicate_checks": {
+    "exact_resume_duplicates": 0,
+    "exact_jd_duplicates": 0,
+    "exact_resume_body_duplicates": 0,
+    "exact_jd_body_duplicates": 0,
+    "near_duplicate_resumes_cos90": 0,
+    "near_duplicate_resumes_cos95": 0,
+    "near_duplicate_jds_cos90": 0,
+    "near_duplicate_jds_cos95": 0,
+    "near_duplicate_resume_bodies_cos95": 0,
+    "near_duplicate_jd_bodies_cos95": 0
+  },
+  "resume_section_headers": [
+    "CEH",
+    "CEH, CISSP",
+    "CEH, PMP",
+    "CERTIFICATIONS",
+    "CISSP",
+    "CISSP, CEH",
+    "CISSP, PMP",
+    "EDUCATION",
+    "PMP",
+    "PMP, CEH",
+    "PMP, CISSP",
+    "PROFESSIONAL SUMMARY",
+    "SKILLS",
+    "WORK EXPERIENCE"
+  ],
+  "jd_section_headers": [
+    "ABOUT THE ROLE",
+    "NICE TO HAVE: GCP, SQL, CI/CD",
+    "NICE TO HAVE: PPC, PR, SEO",
+    "RESPONSIBILITIES"
+  ]
+}

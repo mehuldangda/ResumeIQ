@@ -1,0 +1,102 @@
+{
+  "benchmark_splits": {
+    "train": 343,
+    "val": 129,
+    "test": 128
+  },
+  "selected_classifier": "Logistic Regression (C=1.0)",
+  "classifier_comparison": {
+    "Majority Baseline": {
+      "val_accuracy": 0.3256,
+      "val_macro_f1": 0.1637,
+      "test_accuracy": 0.3281,
+      "test_precision": 0.1094,
+      "test_recall": 0.3333,
+      "test_macro_f1": 0.1647
+    },
+    "TF-IDF Cosine Baseline": {
+      "val_accuracy": 0.6047,
+      "val_macro_f1": 0.6028,
+      "test_accuracy": 0.7109,
+      "test_precision": 0.7215,
+      "test_recall": 0.7108,
+      "test_macro_f1": 0.7123
+    },
+    "Logistic Regression (C=1.0)": {
+      "val_accuracy": 0.8837,
+      "val_macro_f1": 0.8848,
+      "test_accuracy": 0.875,
+      "test_precision": 0.8901,
+      "test_recall": 0.8754,
+      "test_macro_f1": 0.8772
+    },
+    "Random Forest (depth=4)": {
+      "val_accuracy": 0.8837,
+      "val_macro_f1": 0.8821,
+      "test_accuracy": 0.8359,
+      "test_precision": 0.8427,
+      "test_recall": 0.8359,
+      "test_macro_f1": 0.8361
+    },
+    "Gaussian Naive Bayes": {
+      "val_accuracy": 0.8837,
+      "val_macro_f1": 0.8832,
+      "test_accuracy": 0.8125,
+      "test_precision": 0.818,
+      "test_recall": 0.8123,
+      "test_macro_f1": 0.8138
+    },
+    "Linear SVM (C=0.5)": {
+      "val_accuracy": 0.845,
+      "val_macro_f1": 0.8458,
+      "test_accuracy": 0.8281,
+      "test_precision": 0.8383,
+      "test_recall": 0.8283,
+      "test_macro_f1": 0.83
+    }
+  },
+  "final_test_metrics": {
+    "accuracy": 0.8516,
+    "macro_precision": 0.8614,
+    "macro_recall": 0.8516,
+    "macro_f1": 0.8538
+  },
+  "per_class_test": {
+    "Low Match": {
+      "precision": 0.875,
+      "recall": 0.814,
+      "f1-score": 0.8434,
+      "support": 43.0
+    },
+    "Partial Match": {
+      "precision": 0.7347,
+      "recall": 0.8571,
+      "f1-score": 0.7912,
+      "support": 42.0
+    },
+    "Match": {
+      "precision": 0.9744,
+      "recall": 0.8837,
+      "f1-score": 0.9268,
+      "support": 43.0
+    },
+    "macro avg": {
+      "precision": 0.8614,
+      "recall": 0.8516,
+      "f1-score": 0.8538,
+      "support": 128.0
+    },
+    "weighted avg": {
+      "precision": 0.8623,
+      "recall": 0.8516,
+      "f1-score": 0.8543,
+      "support": 128.0
+    }
+  },
+  "ridge_test_metrics": {
+    "mae": 0.1328,
+    "rmse": 0.1673,
+    "r2": 0.6389
+  },
+  "curated_roles_count": 14
+}

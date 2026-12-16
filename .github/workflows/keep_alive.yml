@@ -1,0 +1,26 @@
+name: Keep Streamlit App Alive
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+jobs:
+  ping-streamlit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping deployed Streamlit Community Cloud app
+        env:
+          STREAMLIT_APP_URL: ${{ vars.STREAMLIT_APP_URL }}
+        run: |
+          if [ -z "$STREAMLIT_APP_URL" ]; then
+            echo "STREAMLIT_APP_URL repository variable is not set yet. Skipping keep-alive request."
+            echo "Set it under Settings -> Secrets and variables -> Actions -> Variables -> STREAMLIT_APP_URL after deploying."
+            exit 0
+          fi
+          STATUS=$(curl -sS -L -o /dev/null -w "%{http_code}" --max-time 30 "$STREAMLIT_APP_URL")
+          echo "HTTP response from $STREAMLIT_APP_URL: $STATUS"
+          if [ "$STATUS" -lt 200 ] || [ "$STATUS" -ge 400 ]; then
+            echo "Keep-alive request failed with status $STATUS"
+            exit 1
+          fi
