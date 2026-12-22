@@ -160,7 +160,7 @@ All TF-IDF vectorizers and feature scalers were fit strictly inside training spl
 - **Final Production Classifier (`Logistic Regression C=1.0`, Train+Val refit → Held-Out Test `n=128`)**:
   - Accuracy: `0.8516` · Macro Precision: `0.8614` · Macro Recall: `0.8516` · Macro F1: `0.8538`
   - Per-class F1: `Low Match` `0.8434` (`n=43`), `Partial Match` `0.7912` (`n=42`), `Match` `0.9268` (`n=43`)
-- **Ridge Regression (`alpha=10.0`) Alignment Estimator**: Held-Out Test `MAE = 0.1328`, `RMSE = 0.1673`, `R² = 0.6389`.
+- **Ridge Regression (`alpha=5.0`) Alignment Estimator**: Held-Out Test `MAE = 0.1328`, `RMSE = 0.1673`, `R² = 0.6389`.
 - **Original 500-Pair Kaggle Dataset (`80/20` holdout + 5-Fold Grouped CV)**: `Logistic Regression (C=1.0)` achieved `0.7700` test accuracy (`0.7479` Macro F1) and `Ridge Regression (alpha=10.0)` achieved `0.5958` R².
 
 Full breakdowns and confusion matrices are documented in [`reports/MODEL_EVALUATION_REPORT.md`](reports/MODEL_EVALUATION_REPORT.md) and [`reports/confusion_matrix.png`](reports/confusion_matrix.png).
